@@ -1,0 +1,4 @@
+An A/B test was conducted on an e-commerce dataset with 200 users.
+Conversion rates and average revenue were compared between control and test groups.
+Chi-square and t-tests were used for statistical validation.
+Based on p-values, a data-driven recommendation was made regarding rollout of the test variant.
